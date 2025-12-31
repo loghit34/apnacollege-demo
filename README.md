@@ -1,2 +1,2 @@
 # apnacollege-demo
-first of code
+first of code python
